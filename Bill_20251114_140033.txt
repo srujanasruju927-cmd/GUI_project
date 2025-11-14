@@ -1,0 +1,9 @@
+******** RETAIL SHOP BILL ********
+
+Product: srujana
+ID: 789455
+Qty: 1
+Amount: ₹80.0
+--------------------------
+
+Grand Total: ₹80.0
